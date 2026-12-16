@@ -36,6 +36,7 @@ gc_collect	<local>
 generators	<local>
 chameleon	<local>
 chaos	<local>
+complex	<local>
 comprehensions	<local>
 crypto_pyaes	<local>
 dask	<local>
